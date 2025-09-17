@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Word Automation</title>
+</head>
+<body>
+    <h1>Word 自動化</h1>
+    <button id="circleBtn">圓形</button>
+    <button id="rectBtn">矩形</button>
+    <button id="textBtn">Hi Word!</button>
+</body>
+<script>
+	// 在你的網頁 (index.html) 中
+document.getElementById('circleBtn').addEventListener('click', () => {
+	alert('circle');
+    window.electronAPI.runWordAction('circle');
+});
+
+document.getElementById('rectBtn').addEventListener('click', () => {
+    window.electronAPI.runWordAction('rect');
+});
+
+document.getElementById('textBtn').addEventListener('click', () => {
+    window.electronAPI.runWordAction('Hi');
+});
+</script>
+</html>
